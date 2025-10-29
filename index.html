@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+  <div id="pantallaCarga">
+    <h1>¿Deseas jugar?</h1>
+    <button id="btnSi">Sí</button>
+    <button id="btnNo">No</button>
+  </div>
+
+  <div id="juego" class="pantallas" style="display:none;">
+    <div class="area" role="application" aria-label="dodge objects">
+      <canvas id="lienzo" width="1000" height="1000"></canvas>
+    </div>
+
+    <div class="control">
+      <p>Marcador</p>
+      <span class="playerNameDisplay"></span>
+      <div class="marcador">0</div>
+      <div class="vidas">5</div>
+    </div>
+    
+    <audio id="musicaFondo" loop>
+      <source src="lachimichanga.mp3" type="audio/mpeg">
+      Lamentablemente tu navegador no soporto este flow
+    </audio>
+
+  <script src="js/logica.js"></script>
+</body>
+</html>
